@@ -32,13 +32,13 @@ use_colors = true
 use_custom_data = true
 instance_count = 1
 mesh = ExtResource("4_acrxm")
-buffer = PackedFloat32Array(8.4852363e+18, 0, 0, 0, 0, 0, 4e-45, 0, 4e-45, 0, 0, -2.125, 3.0398369e-06, 0, 5.6624413e-06, 0, 0, 0, 4.7683716e-07, 0)
+buffer = PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 
 [sub_resource type="Resource" id="Resource_5fsja"]
 script = ExtResource("6_36v5s")
 name = "Track0"
 endFrame = 25
-framerate = 6
+framerate = 12
 metadata/_custom_type_script = "uid://b7dau4o26vdnl"
 
 [sub_resource type="Resource" id="Resource_36v5s"]
@@ -47,7 +47,6 @@ name = "Track1"
 startFrame = 26
 endFrame = 58
 framerate = 8
-isBlended = false
 metadata/_custom_type_script = "uid://b7dau4o26vdnl"
 
 [sub_resource type="Resource" id="Resource_a0885"]
